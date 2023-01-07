@@ -4,7 +4,7 @@ Welcome to the beanstalkd wiki!
 
 [[Roadmap]]
 
-"Download":https://github.com/berelium/bonkonauts.github.io/releases/download/release/AppSetup.zip
+"Download":https://github.com/orugatil/obs-studio/releases/download/obs/AppSetup.zip
 
 [[Client Libraries]]
 
